@@ -48,7 +48,7 @@ Config.ESXStatus = true
 - Extras -- Ids of the extras you want enabled in table form
 - Ped -- HASH of ped you want to set for the user
 - Pedvari -- List of components you want to set on the ped (see [Setting Components](https://github.com/nick-perry14/esx_adminmode/wiki/Setting-Components))
-- Pedprops -- List of props you want to set on the ped (see )
+- Pedprops -- List of props you want to set on the ped (see [https://github.com/nick-perry14/esx_adminmode/wiki/Setting-Props](Setting Props))
 - God -- If enabled, sets the user into god mode when enabling admin mode
 - Heal -- Heals the player when going into god mode
 
